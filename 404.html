@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TenkaPlanner</title>
+<script>
+// GitHub Pages paths are case-sensitive: send any casing of /tenkaplanner to /TenkaPlanner
+(function () {
+  var name = "/TenkaPlanner", p = location.pathname;
+  if (p.toLowerCase().indexOf(name.toLowerCase()) === 0 && p.indexOf(name) !== 0) {
+    var rest = p.slice(name.length);
+    if (rest === "") rest = "/";
+    location.replace(name + rest + location.search + location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<p>Page not found. <a href="/TenkaPlanner/">Go to TenkaPlanner</a></p>
+</body>
+</html>
